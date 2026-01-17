@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    paddding:0;
+    front-family: Arial sans-serif;
+    background-color: #f4f4f4;
+}
+.cotainer {
+  max-width: 600px;
+  margin: 48px auto;
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+h1 {
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #555;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+.whatsapp-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 20px;
+  background-color: #250366;
+  color: white;
+  text-decoration: none;
+  front-weight: bold;
+  border-radius: 8px;
+  
+  
+}
